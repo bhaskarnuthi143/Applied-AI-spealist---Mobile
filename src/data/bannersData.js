@@ -1,0 +1,33 @@
+export const banners = [
+  {
+    id: 'b1',
+    title: 'Spring Book Fair',
+    subtitle: 'Get up to 30% off bestsellers',
+    code: 'SPRING30',
+    discount: 30,
+    backgroundColor: '#4F46E5',
+    accentColor: '#EEF2FF',
+    badge: 'LIMITED TIME',
+  },
+  {
+    id: 'b2',
+    title: 'Tech & Coding Week',
+    subtitle: 'Upgrade your developer career',
+    code: 'DEV20',
+    discount: 20,
+    backgroundColor: '#0EA5E9',
+    accentColor: '#F0F9FF',
+    badge: 'SPECIAL DEAL',
+  },
+  {
+    id: 'b3',
+    title: 'First Order Discount',
+    subtitle: 'Save $10 on orders over $40',
+    code: 'WELCOME10',
+    discountAmount: 10,
+    minSpend: 40,
+    backgroundColor: '#059669',
+    accentColor: '#ECFDF5',
+    badge: 'NEW USER',
+  },
+];
